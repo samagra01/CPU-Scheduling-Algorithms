@@ -1,0 +1,14 @@
+# Compiled object files
+*.o
+
+# Executables
+scheduler
+
+# macOS system file
+.DS_Store
+
+# Editor backups
+*~
+
+# VSCode settings
+.vscode/
